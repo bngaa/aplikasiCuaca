@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>{{judul}}</title>
+  <link rel="icon" href="/img/cuaca.png">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <nav class="nav-container">
+      <a href="/" class="logo">Aplikasi Cek Cuaca</a>
+      <ul class="nav-menu">
+        <li><a href="/">Home</a></li>
+        <li><a href="/tentang">Tentang</a></li>
+        <li><a href="/bantuan">Bantuan</a></li>
+        <li><a href="/berita">Berita</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <div class="news-section">
+      <!-- Header Berita -->
+      <div class="news-header">
+        <h2>Berita Terkini</h2>
+      </div>
+
+      <!-- Search Form -->
+      <form class="news-search-form" action="/berita" method="get">
+        <div class="search-row">
+          <input 
+            type="text" 
+            name="keyword" 
+            class="search-input"
+            placeholder="Cari topik (mis. cuaca)" 
+            value="{{keyword}}"
+          >
+          <select name="category" class="category-select">
+            <option value="">Semua Kategori</option>
+            <option value="general" {{#eq category "general"}}selected{{/eq}}>Umum</option>
+            <option value="business" {{#eq category "business"}}selected{{/eq}}>Bisnis</option>
+            <option value="entertainment" {{#eq category "entertainment"}}selected{{/eq}}>Hiburan</option>
+            <option value="health" {{#eq category "health"}}selected{{/eq}}>Kesehatan</option>
+            <option value="science" {{#eq category "science"}}selected{{/eq}}>Sains</option>
+            <option value="sports" {{#eq category "sports"}}selected{{/eq}}>Olahraga</option>
+            <option value="technology" {{#eq category "technology"}}selected{{/eq}}>Teknologi</option>
+          </select>
+          <button type="submit" class="search-button">Cari</button>
+        </div>
+      </form>
+
+      <!-- News List -->
+      <div class="news-list">
+        {{#if error}}
+          <p class="error-message">{{error}}</p>
+        {{else}}
+          {{#if articles}}
+            {{#each articles}}
+              <div class="news-item">
+                <h3>{{this.title}}</h3>
+                <p class="news-description">{{this.description}}</p>
+                <div class="news-meta">
+                  <span class="news-source">{{this.source}}</span>
+                  <span class="news-date">{{this.published}}</span>
+                </div>
+                <a href="{{this.url}}" target="_blank" class="read-more">Baca Selengkapnya</a>
+              </div>
+            {{/each}}
+          {{else}}
+            <p class="error-message">Tidak ada berita yang ditemukan.</p>
+          {{/if}}
+        {{/if}}
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>Dikembangkan oleh Bunga Aprillia</p>
+    </div>
+  </footer>
+</body>
+</html>

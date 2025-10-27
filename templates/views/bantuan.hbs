@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Bantuan - Aplikasi Cek Cuaca</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="icon" href="/img/cuaca.png">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="/" class="logo">Aplikasi Cek Cuaca</a>
+            <ul class="nav-menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/tentang">Tentang</a></li>
+                <li><a href="/bantuan">Bantuan</a></li>
+                <li><a href="/berita">Berita</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <section class="help-section">
+            <div class="help-card">
+                <div class="help-header">
+                    <h1>Pusat Bantuan</h1>
+                    <p>Pertanyaan yang Sering Diajukan (FAQ)</p>
+                </div>
+
+                <div class="faq-content">
+                    <div class="faq-category">
+                        <h2>ℹ️ Tentang Halaman dan API</h2>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>a. Halaman ini digunakan untuk apa?</h3>
+                                <span class="toggle-icon">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Halaman ini digunakan untuk memberikan informasi dan panduan kepada pengguna mengenai cara menggunakan aplikasi Cek Cuaca. Di dalamnya terdapat daftar pertanyaan yang sering diajukan (FAQ) beserta jawabannya agar pengguna dapat memahami fungsi dan fitur aplikasi dengan mudah.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>b. Apa itu API?</h3>
+                                <span class="toggle-icon">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>API (Application Programming Interface) adalah sekumpulan aturan atau protokol yang memungkinkan satu aplikasi berkomunikasi dengan aplikasi lain. Dalam konteks aplikasi ini, API digunakan untuk mengambil data cuaca dari server eksternal agar dapat ditampilkan kepada pengguna secara real-time.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>c. API apa yang digunakan dalam aplikasi ini?</h3>
+                                <span class="toggle-icon">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Aplikasi ini menggunakan dua API utama:</p>
+                                <ul>
+                                    <li><strong>Mapbox API</strong> – digunakan untuk mendapatkan koordinat lokasi berdasarkan nama kota atau alamat yang dimasukkan pengguna.</li>
+                                    <li><strong>WeatherStack API</strong> – digunakan untuk mengambil data cuaca terkini (suhu, kondisi langit, dan sebagainya) berdasarkan koordinat tersebut.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>d. Salah satu pola arsitektur API adalah RESTful</h3>
+                                <span class="toggle-icon">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>RESTful API adalah gaya arsitektur yang menggunakan protokol HTTP untuk pertukaran data. Data biasanya dikirim dalam format JSON dan menggunakan metode seperti <code>GET</code>, <code>POST</code>, <code>PUT</code>, dan <code>DELETE</code>. RESTful API banyak digunakan karena sederhana, cepat, dan mudah diintegrasikan antar aplikasi.</p>
+                                <div class="api-diagram">
+                                    <p><strong>Contoh ilustrasi arsitektur RESTful API:</strong></p>
+                                    <img src="/img/api-arsitektur.png" alt="Diagram Arsitektur RESTful API">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-support">
+                        <h2>Masih Butuh Bantuan?</h2>
+                        <p>Jika Anda tidak menemukan jawaban yang Anda cari, silakan hubungi tim support kami.</p>
+                        <div class="support-contact">
+                            <p>📧 Email: support@weatherapp.com</p>
+                            <p>🕒 Waktu Respon: 1x24 jam</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Dikembangkan oleh Bunga Aprillia</p>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Toggle Script
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const faqItem = question.parentElement;
+                faqItem.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>

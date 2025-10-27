@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Aplikasi Cek Cuaca</title>
+    <link rel="icon" href="/img/cuaca.jpg">
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="/" class="logo">Aplikasi Cek Cuaca</a>
+            <ul class="nav-menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/tentang">Tentang</a></li>
+                <li><a href="/bantuan">Bantuan</a></li>
+                <li><a href="/berita">Berita</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <section class="hero-section">
+            <div class="weather-card">
+                <div class="weather-content">
+                    <h1>Cek Cuaca Hari Ini! 🌤️</h1>
+                    <p class="weather-tagline">Dapatkan informasi cuaca terkini di lokasi Anda dengan cepat dan akurat</p>
+                    
+                    <form class="weather-form">
+                        <input type="text" placeholder="Masukkan nama kota atau lokasi">
+                        <button type="submit">Cari Lokasi</button>
+                    </form>
+                    
+                    <div class="weather-messages">
+                        <p id="pesan-1"></p>
+                        <p id="pesan-2"></p>
+                    </div>
+                </div>
+                
+                <div class="weather-visual">
+                    <img src="/img/cuaca.jpg" alt="Ilustrasi Cuaca">
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Dikembangkan oleh Bunga Aprillia</p>
+        </div>
+    </footer>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>
